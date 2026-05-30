@@ -1,0 +1,8 @@
+/* frontend/src/style.css */
+@import "tailwindcss";
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
