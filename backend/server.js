@@ -22,6 +22,7 @@ let snap = new midtransClient.Snap({
     clientKey: process.env.MIDTRANS_CLIENT_KEY
 });
 
+
 const app = express();
 const server = createServer(app); 
 
