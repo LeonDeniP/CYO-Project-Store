@@ -141,7 +141,7 @@ app.post('/api/checkout', async (req, res) => {
       items: itemDetails 
     });
 
-    const SERVER_KEY = 'Mid-server-YccVw0tDn97-tkWPzb1MdoTK'; 
+    const SERVER_KEY = process.env.MIDTRANS_SERVER_KEY; 
     const tokenBase64 = Buffer.from(SERVER_KEY + ':').toString('base64');
 
     const response = await fetch('https://app.sandbox.midtrans.com/snap/v1/transactions', {
